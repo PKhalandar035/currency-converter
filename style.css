@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.converter {
+    width: 470px;
+    background: white;
+
+    padding: 30px;
+    border-radius: 20px;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Amount */
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+
+    color: #555;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+
+    border: 1px solid #ddd;
+    border-radius: 10px;
+
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #667eea;
+}
+
+/* Currency area */
+
+.currency-container {
+    display: grid;
+    grid-template-columns: 1fr 50px 1fr;
+    gap: 10px;
+
+    align-items: end;
+}
+
+.currency-select {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    background: #f8f9ff;
+
+    border: 1px solid #ddd;
+    border-radius: 10px;
+
+    padding: 0 10px;
+}
+
+.currency-select span {
+    font-size: 25px;
+    margin-right: 5px;
+}
+
+select {
+    width: 100%;
+
+    padding: 13px 5px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+/* Swap */
+
+#swapBtn {
+    width: 45px;
+    height: 45px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #667eea;
+    color: white;
+
+    font-size: 23px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#swapBtn:hover {
+    background: #5568d9;
+    transform: rotate(180deg);
+}
+
+/* Convert */
+
+.convert-btn {
+    width: 100%;
+
+    margin-top: 30px;
+    padding: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #667eea;
+    color: white;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.convert-btn:hover {
+    background: #5568d9;
+}
+
+/* Result */
+
+.result {
+    margin-top: 25px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    background: #f3f5ff;
+
+    border-radius: 12px;
+
+    color: #333;
+
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.rate {
+    text-align: center;
+
+    margin-top: 12px;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+/* Mobile */
+
+@media (max-width: 500px) {
+
+    .converter {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .currency-container {
+        grid-template-columns: 1fr;
+    }
+
+    #swapBtn {
+        margin: 5px auto;
+    }
+}

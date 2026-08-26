@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="converter">
+
+    <h1>💱 Currency Converter</h1>
+
+    <div class="input-group">
+        <label>Amount</label>
+        <input type="number" id="amount" value="1" min="0">
+    </div>
+
+    <div class="currency-container">
+
+        <div class="currency-section">
+            <label>From</label>
+
+            <div class="currency-select">
+                <span id="fromFlag">🇺🇸</span>
+
+                <select id="fromCurrency">
+                    <option value="USD" data-flag="🇺🇸">USD - US Dollar</option>
+                    <option value="INR" data-flag="🇮🇳">INR - Indian Rupee</option>
+                    <option value="EUR" data-flag="🇪🇺">EUR - Euro</option>
+                    <option value="GBP" data-flag="🇬🇧">GBP - British Pound</option>
+                    <option value="JPY" data-flag="🇯🇵">JPY - Japanese Yen</option>
+                    <option value="AUD" data-flag="🇦🇺">AUD - Australian Dollar</option>
+                    <option value="CAD" data-flag="🇨🇦">CAD - Canadian Dollar</option>
+                </select>
+            </div>
+        </div>
+
+        <button id="swapBtn">⇄</button>
+
+        <div class="currency-section">
+            <label>To</label>
+
+            <div class="currency-select">
+                <span id="toFlag">🇮🇳</span>
+
+                <select id="toCurrency">
+                    <option value="INR" data-flag="🇮🇳">INR - Indian Rupee</option>
+                    <option value="USD" data-flag="🇺🇸">USD - US Dollar</option>
+                    <option value="EUR" data-flag="🇪🇺">EUR - Euro</option>
+                    <option value="GBP" data-flag="🇬🇧">GBP - British Pound</option>
+                    <option value="JPY" data-flag="🇯🇵">JPY - Japanese Yen</option>
+                    <option value="AUD" data-flag="🇦🇺">AUD - Australian Dollar</option>
+                    <option value="CAD" data-flag="🇨🇦">CAD - Canadian Dollar</option>
+                </select>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="convert-btn" id="convertBtn">
+        Convert
+    </button>
+
+    <div class="result" id="result">
+        1 USD = 0 INR
+    </div>
+
+    <p class="rate" id="rate"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
